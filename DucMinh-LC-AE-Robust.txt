@@ -1,0 +1,178 @@
+# Reading Note R08: Bit-Interleaved Coded Modulation (Caire, Taricco & Biglieri, 1998)
+
+- **Mã tài liệu:** R08
+- **Người đọc:** Lê Đức Minh
+- **Ngày đọc:** 28/11/2026
+
+## 1. Vấn đề bài giải quyết
+TCM tối ưu cho kênh AWGN, nhưng trên kênh fading Rayleigh độ tin cậy phụ thuộc diversity mức ký hiệu nên cần trellis rất dài. Bài xây khung lý thuyết cho BICM (mã nhị phân, đan xen bit, ánh xạ) và chỉ ra diversity bằng khoảng cách Hamming mức bit $d_2(C)$ của mã nhị phân.
+
+## 2. Phương pháp
+- **Phát:** mã nhị phân, đan xen bit lý tưởng, ánh xạ $\mu$ ($m$ bit/ký hiệu), kênh.
+- **Thu:** metric từng bit (ML chính xác hoặc max-log), giải đan xen, giải mã Viterbi.
+- **Mô hình tương đương:** $m$ kênh nhị phân song song, độc lập.
+- **Phân tích:** dùng dung năng, cutoff rate và chặn xác suất lỗi (Bhattacharyya, expurgated).
+
+## 3. Giả định về kênh và CSI
+AWGN và fading Rayleigh; đan xen lý tưởng nên các bit mã thấy fading độc lập; bộ thu biết CSI hoàn hảo. Bài không xét ước lượng kênh và pilot.
+
+## 4. Baseline và thước đo
+- **Baseline:** TCM / điều chế mã hóa mức ký hiệu (CM).
+- **Thước đo:** dung năng, cutoff rate $R_0\text{ [bit/chiều]}$, xác suất lỗi bit $P_b$ theo $E_b/N_0\text{ [dB]}$.
+
+## 5. Kết quả chính
+- $C_{\text{BICM}} \le C_{\text{CM}}$; tổn thất dung năng nhỏ trên AWGN.
+- Trên Rayleigh, $R_0$ của BICM vượt CM khi $R_0 > 1\text{ bit/chiều}$.
+- Gray labeling cho $N_{\min}(1) \le 1$ và tiệm cận tối ưu; set partitioning hoạt động kém.
+- Rayleigh tiệm cận: độ dốc $P_b$ theo $E_b/N_0$ tỉ lệ với $d_2(C)$.
+
+## 6. Hạn chế (bài tự nêu và SV nhận thấy)
+- **Bài nêu:** BICM kém CM một chút về dung năng trên AWGN.
+- **SV nhận thấy:** giả định đan xen lý tưởng và CSI hoàn hảo; nhãn Gray cố định, không tối ưu chòm sao; chưa xét ước lượng kênh.
+
+## 7. Điều dự án này dùng lại
+- Chuỗi BICM: demapper cho LLR từng bit, rồi bộ giải mã LDPC 5G; baseline QAM Gray + demapper APP.
+- **Nối BMD với BCE:** đặt $q = \sigma(\text{LLR}) = P(b=1 \mid y)$; bộ giải mã LDPC coi các bit độc lập, đó chính là BMD.
+- Loss $\text{BCE} = -\mathbb{E}[b \ln q + (1-b)\ln(1-q)]$ đo xác suất $q$ "tệ" cỡ nào so với bit thật.
+- Tốc độ BMD mỗi bit $R = 1 - \text{BCE}/\ln 2\text{ [bit/bit]}$ (hàm `bmd_rate`, ô 3.1b), nên giảm BCE tương đương với tăng $R$.
+- $m \cdot R \le I(X; Y)$; BCE đạt nhỏ nhất khi $q$ là xác suất hậu nghiệm đúng.
+- **Ý nghĩa tối ưu hóa:** huấn luyện mạng bằng BCE theo từng bit giúp đồng bộ trực tiếp hàm mục tiêu với tốc độ khả đạt (BMD rate) của bộ giải mã LDPC phía sau.
+- Đồng thời, cách tiếp cận này tránh được sự bùng nổ $2^m$ lớp đầu ra của cross-entropy mức ký hiệu khi bậc điều chế $m$ tăng cao, giúp quá trình tối ưu ổn định và dễ mở rộng.
+
+## 8. Điều dự án này khác, và vì sao khác là có ý nghĩa
+AE học chòm sao và demapper end-to-end bằng BCE, thay vì nhãn Gray cố định thiết kế theo $d_2$ và $d_h^2$; kênh là OFDM CDL có ước lượng kênh, không phải fading lý tưởng.
+**Ý nghĩa:** kiểm tra xem học end-to-end có vượt được Gray trong cùng giao diện LLR từng bit mà BICM chuẩn hóa hay không.
+
+## 9. Câu hỏi cho Dr. Huynh
+1. Khi huấn luyện chòm sao bằng BCE, có nên ràng buộc nhãn kiểu Gray, hay để mạng tự học nhãn bit?
+2. Ngoài tốc độ BMD, có cần báo cáo thêm cutoff rate để so với bài này không?
+
+## 10. Câu trích dẫn sẵn dùng (kèm DOI đã mở kiểm)
+> "BICM tách mã hóa khỏi điều chế bằng bộ đan xen bit, nên diversity bằng khoảng cách Hamming mức bit của mã nhị phân."
+
+G. Caire, G. Taricco, and E. Biglieri, *IEEE Trans. Inf. Theory*, vol. 44, no. 3, pp. 927–946, May 1998. DOI: `10.1109/18.669123` (đã mở kiểm).
+
+# Reading Note R06: Sionna (Hoydis et al., 2022) và Sionna 2.0.1
+
+
+- **Mã tài liệu:** R06
+- **Người đọc:** Lê Đức Minh
+- **Ngày đọc:** 28/11/2026
+
+## 1. Vấn đề bài giải quyết
+Nghiên cứu lớp vật lý 6G cần bộ mô phỏng liên kết nhanh, khả vi đầu-cuối và tích hợp được mạng nơ-ron, điều các công cụ hiện có còn thiếu. Bài giới thiệu Sionna, thư viện mã nguồn mở tăng tốc GPU cho mô phỏng liên kết.
+
+## 2. Phương pháp (như bài trình bày)
+- Bài (2022) mô tả Sionna trên TensorFlow/Keras: mỗi khối là một lớp Keras; thuật toán viết bằng phép tensor theo lô để chạy song song trên GPU.
+- **Khả vi đầu-cuối:** gradient chảy qua kênh và các khối, nên có thể thay một khối (ví dụ Demapper) bằng mạng nơ-ron.
+- **Tính năng:** FEC (5G LDPC, Polar...), kênh 3GPP TR 38.901, OFDM/MIMO. Ray tracing và CUDA tùy biến chỉ là hướng mở rộng dự kiến, không phải tính năng có sẵn.
+
+## 3. Giả định về kênh và CSI
+- **Bài:** kênh thống kê 3GPP hoặc CIR nạp từ dữ liệu; ước lượng LS tại pilot rồi nội suy.
+- **Notebook:** CDL, CSI từ LS (`nn`) kèm phương sai lỗi; có hệ tham chiếu CSI hoàn hảo.
+
+## 4. Baseline và thước đo
+Bài giới thiệu thư viện, so sánh tính năng với MATLAB, QuaDRiGa, Vienna 5G, AFF3CT, không đo BLER. Dự án dùng Sionna làm chuẩn: unit test (mục 2.3, 4.4) đo độ lệch tương đối của khối tự viết.
+
+## 5. Kết quả chính
+Đóng góp là thư viện mã nguồn mở (giấy phép Apache-2.0), không phải số liệu hiệu năng.
+
+## 6. Hạn chế (bài tự nêu và SV nhận thấy)
+- **Bài nêu:** ray tracing và CUDA tùy biến chưa có; gắn với TensorFlow.
+- **SV nhận thấy:** bản TensorFlow đã lỗi thời so với 2.0.1; notebook tự viết lại một số khối nên cần unit test để đối chiếu.
+
+## 7. Điều dự án này dùng lại
+- **Lưới OFDM:** `ResourceGrid` 14 ký hiệu $\times$ FFT 128, SCS $30\text{ kHz}$, 116 sóng mang hữu dụng (guard `[5, 6]`, DC null), không CP.
+- **Pilot Kronecker:** chuỗi QPSK không chồng nhau cho từng stream, lặp ở ký hiệu 2 và 11 ($1\times 1$: 232 pilot/stream; $2\times 2$: 116, xen kẽ).
+- **`normalize_channel=True`:** chuẩn hóa kênh, năng lượng trung bình mỗi RE bằng 1.
+- **`LSChannelEstimator("nn")`:** $\hat{h} = y \cdot p^* / |p|^2$ tại pilot, phương sai lỗi $N_0 / |p|^2$, rồi nội suy lân cận gần nhất.
+- **`LMMSEEqualizer` (mục 4.3):** $S = N_0 + \text{tổng phương sai lỗi kênh}$; $G = H^H(HH^H + S)^{-1}$; $\hat{x} = \text{diag}(GH)^{-1} G y$; $N_{0,\text{eff}} = 1 / \text{diag}(GH) - 1$.
+
+## 8. Điều dự án này khác, và vì sao khác là có ý nghĩa
+Notebook dùng Sionna 2.0.1 trên PyTorch, trong khi bài báo mô tả TensorFlow. Các khác biệt API chính:
+- **(a)** Khối kế thừa `torch.nn.Module` (qua `Block`), không phải `tf.keras.layers.Layer`.
+- **(b)** Các khối nằm dưới `sionna.phy`, ray tracing tách thành gói `sionna-rt`.
+- **(c)** Precision, device, seed đặt qua `sionna.phy.config`.
+- **(d)** `Block` hỗ trợ `torch.compile`.
+
+**Ý nghĩa:** không thể dùng nguyên API trong bài báo mà phải cập nhật theo kiến trúc PyTorch của Sionna 2.0.1.
+
+## 9. Câu hỏi cho Dr. Huynh
+1. Ray tracing nay là gói `sionna-rt` riêng; dự án có cần nó hay chỉ giữ kênh CDL?
+2. Nên dùng thẳng khối Sionna trong đường huấn luyện, hay giữ bản tự viết kèm unit test?
+
+## 10. Câu trích dẫn sẵn dùng (kèm DOI đã mở kiểm)
+> "Sionna là thư viện mã nguồn mở tăng tốc GPU cho mô phỏng liên kết, khả vi đầu-cuối."
+
+J. Hoydis et al., *arXiv:2203.11854*, 22 Mar 2022 (v2: 20 Mar 2023). DOI: `10.48550/arXiv.2203.11854` (đã mở kiểm).
+
+
+# Reading Note R01: Deep Learning for the Physical Layer (O'Shea & Hoydis, 2017)
+
+- **Mã tài liệu:** R01
+- **Người đọc:** Lê Đức Minh
+- **Ngày đọc:** 28/11/2026
+
+## 1. Vấn đề bài giải quyết
+Hệ thống vô tuyến chia thành các khối riêng (mã hóa, điều chế, ước lượng, cân bằng) nên chưa chắc tối ưu đầu-cuối, nhất là khi kênh hoặc phần cứng khó mô hình hóa. Bài coi cả tuyến truyền (phát, kênh, thu) là một autoencoder và huấn luyện đồng thời bằng SGD.
+
+## 2. Phương pháp
+- **Autoencoder:** tin nhắn one-hot ($M = 2^k$), mạng phát, lớp chuẩn hóa, lớp nhiễu (kênh), mạng thu softmax (Bảng IV).
+- **Mở rộng:** kênh can nhiễu 2 người dùng (trọng số loss động $\alpha_t$); RTN (ước lượng tham số + phép biến đổi khả vi); CNN trên mẫu I/Q thô để phân loại điều chế.
+
+## 3. Giả định về kênh và CSI
+Autoencoder cơ bản: AWGN, $y = x + n$, $\beta = (2R \cdot E_b/N_0)^{-1}$; can nhiễu: AWGN; RTN: Rayleigh 3 tap. Không có pilot hay ước lượng kênh; khi huấn luyện phải biết chính xác hàm truyền của kênh để lan truyền ngược (Mục IV-E). Mô hình $(7,4)$ huấn luyện ở $E_b/N_0 = 7\text{ dB}$.
+
+## 4. Baseline và thước đo
+- **Baseline:** Hamming $(7,4)$ giải mã cứng và MLD; BPSK không mã; QAM + time-sharing (TS); DBPSK + MLSE + Hamming; XGBoost 1000 cây và cây đơn.
+- **Thước đo:** BLER theo $E_b/N_0\text{ [dB]}$; xác suất phân loại đúng theo $\text{SNR [dB]}$.
+
+## 5. Kết quả chính (số, đơn vị, nguồn)
+- $(7,4)$: BLER bằng Hamming $(7,4)$ + MLD (Hình 3a); $(8,8)$: tốt hơn BPSK không mã trên toàn dải $E_b/N_0$ (Hình 3b).
+- Kênh can nhiễu: hơn TS khoảng $0,7\text{ dB}$ với $(4,4)$ và $1\text{ dB}$ với $(4,8)$ tại $\text{BLER} = 10^{-3}$ (Hình 6, Mục III-B).
+- Phân loại điều chế (RML2016.10b): CNN hơn boosted tree khoảng $4\text{ dB}$ ở SNR thấp đến trung bình; cây đơn kém CNN khoảng $6\text{ dB}$ (Hình 11, Mục III-D).
+
+## 6. Hạn chế (bài tự nêu và SV nhận thấy)
+- **Bài nêu (Mục IV):** khó mở rộng khi $M$ lớn ($k = 100$ bit thì $M = 2^{100}$); cần kênh khả vi để lan truyền ngược; huấn luyện ở một SNR không chắc chạy tốt ở SNR khác; mạng số phức chưa được hỗ trợ.
+- **SV nhận thấy (liên hệ LC-AE):** huấn luyện trên kênh mô phỏng (CDL), phụ thuộc dải $E_b/N_0$ khi huấn luyện; dự án đã tránh được giới hạn one-hot nhờ dùng BCE theo bit.
+
+## 7. Điều dự án này dùng lại
+Huấn luyện đầu-cuối bằng cross-entropy, lớp chuẩn hóa sau mạng phát. Về ràng buộc năng lượng: bài dùng $\|x\|^2 = n$ (Hình 3, 4a–b) hoặc công suất trung bình $\mathbb{E}|x_i|^2 \le 1$ (Hình 4c, 6). Notebook mục 2.1 dùng công suất trung bình: `normalize_points` đưa chòm sao về tâm 0 rồi chia cho căn năng lượng trung bình ($\mathbb{E}|x|^2 = 1$).
+
+## 8. Điều dự án này khác, và vì sao khác là có ý nghĩa
+Bài dùng one-hot, kênh đơn giản, khối ngắn; dự án dùng 6 bit/ký hiệu với BCE theo bit, LDPC 5G, kênh OFDM/CDL có ước lượng kênh, và ràng buộc cấu trúc chòm sao để giảm tham số (`Free-64`: 128; `SymGS-2D`: 32; `NUC-1D`: 4).
+**Ý nghĩa:** giải quyết hạn chế mở rộng của bài và hạ độ phức tạp.
+
+## 9. Câu hỏi cho Dr. Huynh
+1. Dự án có cần nhận dạng kênh (system identification) để tới kênh thật, hay giữ phạm vi mô phỏng?
+2. Mức tăng nên báo cáo tại $\text{BLER} = 10^{-2}$ (dự án) hay $10^{-3}$ (bài dùng ở Hình 6)?
+
+## 10. Câu trích dẫn sẵn dùng (kèm DOI đã mở kiểm)
+> "Coi hệ thống truyền thông như một autoencoder cho phép tối ưu đồng thời máy phát và máy thu bằng SGD."
+
+T. O'Shea and J. Hoydis, *IEEE Trans. Cogn. Commun. Netw.*, vol. 3, no. 4, pp. 563–575, Dec. 2017. DOI: `10.1109/TCCN.2017.2758370` (đã mở kiểm).
+
+
+## 7. Unit test mục 4.4 (khớp pipeline Sionna)
+
+Chạy lại lúc 2026-12-01 15:09:23 trên GPU/CPU của lần chạy này. Số trong bảng là độ lệch tương đối so với khối gốc của Sionna (càng nhỏ càng khớp).
+
+Ngưỡng đạt: ĥ, phương sai lỗi, x̂, n_eff < 1e-4; LLR chuỗi B0 < 1e-3; LR-LMMSE chol↔eigen < 1e-3.
+
+| Cấu hình | ĥ (LS-nn) | Phương sai lỗi | x̂ (LMMSE) | n_eff | LLR chuỗi B0 | LR ĥ chol↔eigen | LR lỗi chol↔eigen | Kết quả |
+|---|---:|---:|---:|---:|---:|---:|---:|:---:|
+| 1x1 | 6.7e-08 | 0.0e+00 | 2.3e-07 | 2.8e-07 | 1.6e-05 | 1.5e-07 | 2.9e-11 | ĐẠT |
+| 2x2 | 6.3e-08 | 4.6e-10 | 3.0e-06 | 1.5e-06 | 4.4e-05 | 2.2e-07 | 1.5e-11 | ĐẠT |
+
+**Tổng: 2/2 cấu hình ĐẠT.**
+
+Các bước kiểm tra không in số (đạt nếu không có lỗi): ánh xạ RE dữ liệu/pilot so với `ResourceGridMapper`, và paired seeds (hai hệ thống thấy cùng bit và cùng kênh).
+
+Log gốc của test:
+
+```text
+[1x1] LS-nn h 6.7e-08 | err_var 0.0e+00 | LMMSE x_hat 2.3e-07 | no_eff 2.8e-07 | full B0 chain LLR 1.6e-05
+[1x1] LR-LMMSE chol vs eigen: h 1.5e-07, err 2.9e-11 | NMSE @12 dB: LS -16.2 dB, LR -35.0 dB (predicted -34.7 dB)
+[2x2] LS-nn h 6.3e-08 | err_var 4.6e-10 | LMMSE x_hat 3.0e-06 | no_eff 1.5e-06 | full B0 chain LLR 4.4e-05
+[2x2] LR-LMMSE chol vs eigen: h 2.2e-07, err 1.5e-11 | NMSE @12 dB: LS -21.5 dB, LR -38.0 dB (predicted -37.8 dB)
+```
