@@ -1,0 +1,403 @@
+=== conda env create === 
+3 channel Terms of Service accepted
+Channels:
+ - conda-forge
+ - defaults
+Platform: win-64
+Target prefix: D:\miniconda\envs\p09c
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: D:\miniconda\envs\p09c
+
+  added / updated specs:
+    - ipykernel
+    - jupyterlab
+    - libblas[build=*openblas]
+    - nbconvert
+    - pandas
+    - pip
+    - psutil
+    - python=3.11
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    pandas-3.1.2               |np2py311hc58f203_1        15.2 MB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        15.2 MB
+
+The following NEW packages will be INSTALLED:
+
+  _python_abi3_supp~ conda-forge/noarch::_python_abi3_support-1.0-hd8ed1ab_3 
+  anyio              conda-forge/noarch::anyio-4.16.0-pyh5ded981_1 
+  argon2-cffi        conda-forge/noarch::argon2-cffi-25.1.0-pyhd8ed1ab_0 
+  argon2-cffi-bindi~ conda-forge/win-64::argon2-cffi-bindings-26.2.0-py311h8beca3f_0 
+  arrow              conda-forge/noarch::arrow-1.4.0-pyhcf101f3_0 
+  asttokens          conda-forge/noarch::asttokens-3.0.2-pyhd8ed1ab_0 
+  async-lru          conda-forge/noarch::async-lru-2.4.0-pyh5ded981_0 
+  attrs              conda-forge/noarch::attrs-26.1.0-pyhcf101f3_0 
+  babel              conda-forge/noarch::babel-2.19.0-pyh5ded981_0 
+  beautifulsoup4     conda-forge/noarch::beautifulsoup4-4.15.0-pyha770c72_0 
+  bleach             conda-forge/noarch::bleach-6.4.0-pyhcf101f3_0 
+  bleach-with-css    conda-forge/noarch::bleach-with-css-6.4.0-hac0b51c_0 
+  bzip2              conda-forge/win-64::bzip2-1.0.8-h0ad9c76_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.11.20-h4c7d964_0 
+  certifi            conda-forge/noarch::certifi-2026.11.20-pyhd8ed1ab_0 
+  cffi               conda-forge/win-64::cffi-2.1.1-py311h3485c13_4 
+  charset-normalizer conda-forge/win-64::charset-normalizer-3.5.3-hdf863ae_0 
+  colorama           conda-forge/noarch::colorama-0.4.6-pyhd8ed1ab_1 
+  comm               conda-forge/noarch::comm-0.2.3-pyhe01879c_0 
+  cpython            conda-forge/noarch::cpython-3.11.18-py311hd8ed1ab_0 
+  debugpy            conda-forge/win-64::debugpy-1.8.22-py311h5dfdfe8_1 
+  defusedxml         conda-forge/noarch::defusedxml-0.7.1-pyhd8ed1ab_0 
+  executing          conda-forge/noarch::executing-2.3.0-pyhd8ed1ab_0 
+  fqdn               conda-forge/noarch::fqdn-1.6.0-pyh5ded981_0 
+  h11                conda-forge/noarch::h11-0.16.0-pyhcf101f3_1 
+  h2                 conda-forge/noarch::h2-4.4.1-pyhcf101f3_0 
+  hpack              conda-forge/noarch::hpack-4.2.0-pyhd8ed1ab_0 
+  httpcore           conda-forge/noarch::httpcore-1.0.9-pyh29332c3_0 
+  httpx              conda-forge/noarch::httpx-0.29.0-pyhd8ed1ab_0 
+  hyperframe         conda-forge/noarch::hyperframe-6.1.0-pyhd8ed1ab_0 
+  idna               conda-forge/noarch::idna-3.21-pyh5ded981_0 
+  importlib-metadata conda-forge/noarch::importlib-metadata-10.0.0-pyh5ded981_0 
+  ipykernel          conda-forge/noarch::ipykernel-7.4.0-pyhe2676ad_0 
+  ipython            conda-forge/noarch::ipython-9.19.1-pyhe2676ad_0 
+  ipython_pygments_~ conda-forge/noarch::ipython_pygments_lexers-1.2.0-pyh5ded981_0 
+  isoduration        conda-forge/noarch::isoduration-20.11.0-pyhd8ed1ab_1 
+  jedi               conda-forge/noarch::jedi-0.20.1-pyh5ded981_0 
+  jinja2             conda-forge/noarch::jinja2-3.1.6-pyhcf101f3_1 
+  json5              conda-forge/noarch::json5-0.17.3-pyhd8ed1ab_0 
+  jsonpointer        conda-forge/noarch::jsonpointer-3.12-pyh5ded981_0 
+  jsonschema         conda-forge/noarch::jsonschema-4.26.0-pyhcf101f3_1 
+  jsonschema-specif~ conda-forge/noarch::jsonschema-specifications-2025.9.1-pyhcf101f3_0 
+  jsonschema-with-f~ conda-forge/noarch::jsonschema-with-format-nongpl-4.26.0-hcf101f3_1 
+  jupyter-builder    conda-forge/noarch::jupyter-builder-1.3.1-pyh5ded981_0 
+  jupyter-lsp        conda-forge/noarch::jupyter-lsp-2.3.1-pyhcf101f3_0 
+  jupyter_client     conda-forge/noarch::jupyter_client-8.10.0-pyhcf101f3_0 
+  jupyter_core       conda-forge/noarch::jupyter_core-5.9.1-pyh6dadd2b_0 
+  jupyter_events     conda-forge/noarch::jupyter_events-0.12.1-pyhcf101f3_0 
+  jupyter_server     conda-forge/noarch::jupyter_server-2.21.1-pyh5ded981_0 
+  jupyter_server_te~ conda-forge/noarch::jupyter_server_terminals-0.5.4-pyhcf101f3_0 
+  jupyterlab         conda-forge/noarch::jupyterlab-4.6.7-pyhd8ed1ab_0 
+  jupyterlab_pygmen~ conda-forge/noarch::jupyterlab_pygments-0.3.0-pyhd8ed1ab_2 
+  jupyterlab_server  conda-forge/noarch::jupyterlab_server-2.28.1-pyh5ded981_0 
+  krb5               conda-forge/win-64::krb5-1.22.3-h88049bf_1 
+  lark               conda-forge/noarch::lark-1.3.1-pyhd8ed1ab_0 
+  libblas            conda-forge/win-64::libblas-3.11.0-12_h0adab6e_openblas 
+  libcblas           conda-forge/win-64::libcblas-3.11.0-12_h2a8eebe_openblas 
+  libexpat           conda-forge/win-64::libexpat-2.11.0-h5461014_0 
+  libffi             conda-forge/win-64::libffi-3.7.0-h3d046cb_1 
+  liblapack          conda-forge/win-64::liblapack-3.11.0-12_hd232482_openblas 
+  liblzma            conda-forge/win-64::liblzma-5.8.5-h6590445_0 
+  libopenblas        conda-forge/win-64::libopenblas-0.3.34-pthreads_h952cde7_2 
+  libpython          conda-forge/win-64::libpython-3.11.18-hfb4101e_0_cpython 
+  libsodium          conda-forge/win-64::libsodium-1.0.22-h6a83c73_3 
+  libsqlite          conda-forge/win-64::libsqlite-3.54.1-hf5d6505_101 
+  libzlib            conda-forge/win-64::libzlib-1.3.2-h6590445_4 
+  markupsafe         conda-forge/win-64::markupsafe-3.0.4-py311h5b24874_5 
+  matplotlib-inline  conda-forge/noarch::matplotlib-inline-0.2.2-pyh5ded981_1 
+  mistune            conda-forge/noarch::mistune-3.4.0-pyh5ded981_0 
+  nbclient           conda-forge/noarch::nbclient-0.11.0-pyhcf101f3_1 
+  nbconvert          conda-forge/noarch::nbconvert-7.17.2-h2cff187_0 
+  nbconvert-core     conda-forge/noarch::nbconvert-core-7.17.2-pyh5ded981_0 
+  nbconvert-pandoc   conda-forge/noarch::nbconvert-pandoc-7.17.2-hb164111_0 
+  nbformat           conda-forge/noarch::nbformat-5.11.1-pyhcf101f3_0 
+  nest-asyncio2      conda-forge/noarch::nest-asyncio2-1.7.4-pyh5ded981_0 
+  notebook-shim      conda-forge/noarch::notebook-shim-0.2.4-pyhd8ed1ab_1 
+  numpy              conda-forge/win-64::numpy-2.4.6-py311h65cb7f3_0 
+  openssl            conda-forge/win-64::openssl-3.6.5-hf411b9b_0 
+  overrides          conda-forge/noarch::overrides-7.7.0-pyhd8ed1ab_1 
+  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 
+  pandas             conda-forge/win-64::pandas-3.1.2-np2py311hc58f203_1 
+  pandoc             conda-forge/win-64::pandoc-3.14-h57928b3_1 
+  pandocfilters      conda-forge/noarch::pandocfilters-1.5.1-pyh5ded981_0 
+  parso              conda-forge/noarch::parso-0.8.7-pyhcf101f3_0 
+  pip                conda-forge/noarch::pip-26.3-pyh8b19718_0 
+  platformdirs       conda-forge/noarch::platformdirs-4.14.9-pyh5ded981_0 
+  prometheus_client  conda-forge/noarch::prometheus_client-0.26.0-pyhd8ed1ab_0 
+  prompt-toolkit     conda-forge/noarch::prompt-toolkit-3.0.53-pyha770c72_0 
+  psutil             conda-forge/win-64::psutil-7.2.2-py311hf893f09_4 
+  pure_eval          conda-forge/noarch::pure_eval-0.2.4-pyhd8ed1ab_0 
+  pycparser          conda-forge/noarch::pycparser-3.12-pyh5ded981_1 
+  pygments           conda-forge/noarch::pygments-2.21.0-pyhcf101f3_0 
+  python             conda-forge/win-64::python-3.11.18-hb12b558_0_cpython 
+  python-abi3        conda-forge/noarch::python-abi3-3.11-hac436b5_3 
+  python-dateutil    conda-forge/noarch::python-dateutil-4.0.0-pyh5ded981_0 
+  python-fastjsonsc~ conda-forge/noarch::python-fastjsonschema-2.22.3-pyh5ded981_0 
+  python-gil         conda-forge/noarch::python-gil-3.11.18-hd8ed1ab_0 
+  python-json-logger conda-forge/noarch::python-json-logger-4.2.0-pyhd8ed1ab_0 
+  python-tzdata      conda-forge/noarch::python-tzdata-2026.6-pyh5ded981_0 
+  python_abi         conda-forge/noarch::python_abi-3.11-9_cp311 
+  pywin32            conda-forge/win-64::pywin32-312-py311h0610301_2 
+  pywinpty           conda-forge/win-64::pywinpty-3.1.2-py311hda3d55a_1 
+  pyyaml             conda-forge/win-64::pyyaml-6.0.3-py311h5b24874_4 
+  pyzmq              conda-forge/win-64::pyzmq-27.3.0-py311h0cf78c6_1 
+  referencing        conda-forge/noarch::referencing-0.37.0-pyhcf101f3_0 
+  requests           conda-forge/noarch::requests-2.34.2-pyhcf101f3_0 
+  rfc3339-validator  conda-forge/noarch::rfc3339-validator-0.1.4-pyhd8ed1ab_1 
+  rfc3986-validator  conda-forge/noarch::rfc3986-validator-0.1.1-pyh9f0ad1d_0 
+  rfc3987-syntax     conda-forge/noarch::rfc3987-syntax-1.1.0-pyhe01879c_1 
+  rpds-py            conda-forge/win-64::rpds-py-2026.9.1-py311heaaa886_1 
+  send2trash         conda-forge/noarch::send2trash-2.2.0-pyhe2676ad_0 
+  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 
+  six                conda-forge/noarch::six-1.17.0-pyhe01879c_1 
+  sniffio            conda-forge/noarch::sniffio-1.3.1-pyhd8ed1ab_2 
+  soupsieve          conda-forge/noarch::soupsieve-4.1.4-pyhd8ed1ab_0 
+  stack_data         conda-forge/noarch::stack_data-0.6.3-pyhd8ed1ab_1 
+  terminado          conda-forge/noarch::terminado-0.18.1-pyh6dadd2b_1 
+  tinycss2           conda-forge/noarch::tinycss2-1.4.0-pyhd8ed1ab_0 
+  tk                 conda-forge/win-64::tk-8.6.13-h967ab96_4 
+  tornado            conda-forge/win-64::tornado-6.6.2-py311hc3834d2_0 
+  traitlets          conda-forge/noarch::traitlets-5.16.1-pyhcf101f3_0 
+  typing-extensions  conda-forge/noarch::typing-extensions-4.16.0-h69aa097_0 
+  typing_extensions  conda-forge/noarch::typing_extensions-4.16.0-pyhcf101f3_0 
+  typing_utils       conda-forge/noarch::typing_utils-0.1.0-pyhd8ed1ab_1 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  ucrt               conda-forge/win-64::ucrt-10.0.26100.0-h57928b3_0 
+  uri-template       conda-forge/noarch::uri-template-1.3.0-pyhd8ed1ab_1 
+  urllib3            conda-forge/noarch::urllib3-2.8.0-pyh5ded981_1 
+  vc                 conda-forge/win-64::vc-14.5-h17caf24_45 
+  vc14_runtime       conda-forge/win-64::vc14_runtime-14.52.37029-hfcedb63_45 
+  vcomp14            conda-forge/win-64::vcomp14-14.52.37029-h54d7a3b_45 
+  wcwidth            conda-forge/win-64::wcwidth-0.9.6-py311h4b13a33_0 
+  webcolors          conda-forge/noarch::webcolors-25.10.0-pyhd8ed1ab_0 
+  webencodings       conda-forge/noarch::webencodings-0.6.1-pyh5ded981_0 
+  websocket-client   conda-forge/noarch::websocket-client-1.9.2-pyh5ded981_1 
+  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 
+  winpty             conda-forge/win-64::winpty-0.4.3-h57928b3_5 
+  yaml               conda-forge/win-64::yaml-0.2.7-h7a3f0e1_0 
+  zeromq             conda-forge/win-64::zeromq-4.3.5-h3a581c9_12 
+  zipp               conda-forge/noarch::zipp-4.1.2-pyh5ded981_0 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... WARNING conda.conda_pypi.main:notify_conda_pypi_tip(158): 
+  Did you know? You can install many PyPI packages with conda
+  using conda-pypi. Get started:
+    https://bit.ly/4xXYt0B
+
+done
+Installing pip dependencies: ...working... Ran pip subprocess with arguments:
+['D:\\miniconda\\envs\\p09c\\python.exe', '-m', 'pip', 'install', '-U', '-r', 'D:\\test_run\\condaenv.agnb8i4p.requirements.txt', '--exists-action=b']
+Pip subprocess output:
+Collecting torch==2.14.1 (from -r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1))
+  Using cached torch-2.14.1-cp311-cp311-win_amd64.whl.metadata (38 kB)
+Collecting sionna==2.0.1 (from -r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached sionna-2.0.1-py3-none-any.whl.metadata (6.2 kB)
+Requirement already satisfied: numpy==2.4.6 in D:\miniconda\envs\p09c\Lib\site-packages (from -r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 3)) (2.4.6)
+Collecting scipy==1.16.3 (from -r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 4))
+  Using cached scipy-1.16.3-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Collecting matplotlib==3.11.2 (from -r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached matplotlib-3.11.2-cp311-cp311-win_amd64.whl.metadata (80 kB)
+Collecting h5py==3.16.0 (from -r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 6))
+  Using cached h5py-3.16.0-cp311-cp311-win_amd64.whl.metadata (3.1 kB)
+Collecting filelock (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1))
+  Using cached filelock-4.3.3-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: typing-extensions>=4.10.0 in D:\miniconda\envs\p09c\Lib\site-packages (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: setuptools>=77.0.3 in D:\miniconda\envs\p09c\Lib\site-packages (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1)) (84.2.1)
+Collecting sympy>=1.13.3 (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1))
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1))
+  Using cached networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Requirement already satisfied: jinja2 in D:\miniconda\envs\p09c\Lib\site-packages (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1)) (3.1.6)
+Collecting fsspec>=0.8.5 (from torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1))
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting importlib-resources>=6.5.2 (from sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached importlib_resources-7.1.0-py3-none-any.whl.metadata (4.0 kB)
+Collecting sionna-rt (from sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached sionna_rt-2.2.1-py3-none-any.whl.metadata (4.9 kB)
+Collecting contourpy>=1.0.1 (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached contourpy-1.3.3-cp311-cp311-win_amd64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached fonttools-4.69.1-cp311-cp311-win_amd64.whl.metadata (150 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached kiwisolver-1.5.1-cp311-cp311-win_amd64.whl.metadata (5.2 kB)
+Requirement already satisfied: packaging>=20.0 in D:\miniconda\envs\p09c\Lib\site-packages (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5)) (26.4)
+Collecting pillow>=9 (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached pillow-13.0.0-cp311-cp311-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=3 (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5))
+  Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: python-dateutil>=2.7 in D:\miniconda\envs\p09c\Lib\site-packages (from matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5)) (4.0.0)
+Requirement already satisfied: tzdata in D:\miniconda\envs\p09c\Lib\site-packages (from python-dateutil>=2.7->matplotlib==3.11.2->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 5)) (2026.6)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1))
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in D:\miniconda\envs\p09c\Lib\site-packages (from jinja2->torch==2.14.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 1)) (3.0.4)
+Collecting mitsuba==3.9.1 (from sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached mitsuba-3.9.1-cp311-cp311-win_amd64.whl.metadata (6.9 kB)
+Collecting drjit==1.5.0 (from sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached drjit-1.5.0-cp311-cp311-win_amd64.whl.metadata (6.6 kB)
+Collecting ipywidgets>=8.1.5 (from sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached ipywidgets-8.1.9-py3-none-any.whl.metadata (2.4 kB)
+Collecting pythreejs>=2.4.2 (from sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached pythreejs-2.4.2-py3-none-any.whl.metadata (5.4 kB)
+Requirement already satisfied: comm>=0.1.3 in D:\miniconda\envs\p09c\Lib\site-packages (from ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.2.3)
+Requirement already satisfied: ipython>=6.1.0 in D:\miniconda\envs\p09c\Lib\site-packages (from ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (9.19.1)
+Requirement already satisfied: traitlets>=4.3.1 in D:\miniconda\envs\p09c\Lib\site-packages (from ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (5.16.1)
+Collecting widgetsnbextension~=4.0.16 (from ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached widgetsnbextension-4.0.16-py3-none-any.whl.metadata (1.6 kB)
+Collecting jupyterlab_widgets~=3.0.17 (from ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached jupyterlab_widgets-3.0.17-py3-none-any.whl.metadata (20 kB)
+Requirement already satisfied: colorama>=0.4.4 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.4.6)
+Requirement already satisfied: ipython-pygments-lexers>=1.0.0 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (1.2.0)
+Requirement already satisfied: jedi>=0.18.2 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.20.1)
+Requirement already satisfied: matplotlib-inline>=0.1.6 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.2.2)
+Requirement already satisfied: prompt_toolkit<3.1.0,>=3.0.41 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (3.0.53)
+Requirement already satisfied: psutil>=7 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (7.2.2)
+Requirement already satisfied: pygments>=2.14.0 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (2.21.0)
+Requirement already satisfied: stack_data>=0.6.0 in D:\miniconda\envs\p09c\Lib\site-packages (from ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.6.3)
+Requirement already satisfied: wcwidth>=0.1.4 in D:\miniconda\envs\p09c\Lib\site-packages (from prompt_toolkit<3.1.0,>=3.0.41->ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.9.6)
+Requirement already satisfied: parso<0.9.0,>=0.8.7 in D:\miniconda\envs\p09c\Lib\site-packages (from jedi>=0.18.2->ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.8.7)
+Collecting ipydatawidgets>=1.1.1 (from pythreejs>=2.4.2->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached ipydatawidgets-4.3.5-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting traittypes>=0.2.0 (from ipydatawidgets>=1.1.1->pythreejs>=2.4.2->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2))
+  Using cached traittypes-0.2.3-py2.py3-none-any.whl.metadata (1.2 kB)
+Requirement already satisfied: executing>=1.2.0 in D:\miniconda\envs\p09c\Lib\site-packages (from stack_data>=0.6.0->ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (2.3.0)
+Requirement already satisfied: asttokens>=2.1.0 in D:\miniconda\envs\p09c\Lib\site-packages (from stack_data>=0.6.0->ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (3.0.2)
+Requirement already satisfied: pure_eval in D:\miniconda\envs\p09c\Lib\site-packages (from stack_data>=0.6.0->ipython>=6.1.0->ipywidgets>=8.1.5->sionna-rt->sionna==2.0.1->-r D:\test_run\condaenv.agnb8i4p.requirements.txt (line 2)) (0.2.4)
+Using cached torch-2.14.1-cp311-cp311-win_amd64.whl (124.1 MB)
+Using cached sionna-2.0.1-py3-none-any.whl (562 kB)
+Using cached scipy-1.16.3-cp311-cp311-win_amd64.whl (38.7 MB)
+Using cached matplotlib-3.11.2-cp311-cp311-win_amd64.whl (9.3 MB)
+Using cached h5py-3.16.0-cp311-cp311-win_amd64.whl (3.2 MB)
+Using cached contourpy-1.3.3-cp311-cp311-win_amd64.whl (225 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Using cached fonttools-4.69.1-cp311-cp311-win_amd64.whl (1.9 MB)
+Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Using cached importlib_resources-7.1.0-py3-none-any.whl (37 kB)
+Using cached kiwisolver-1.5.1-cp311-cp311-win_amd64.whl (70 kB)
+Using cached networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Using cached pillow-13.0.0-cp311-cp311-win_amd64.whl (7.3 MB)
+Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached filelock-4.3.3-py3-none-any.whl (245 kB)
+Using cached sionna_rt-2.2.1-py3-none-any.whl (8.5 MB)
+Using cached drjit-1.5.0-cp311-cp311-win_amd64.whl (4.3 MB)
+Using cached mitsuba-3.9.1-cp311-cp311-win_amd64.whl (45.3 MB)
+Using cached ipywidgets-8.1.9-py3-none-any.whl (140 kB)
+Using cached jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
+Using cached widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
+Using cached pythreejs-2.4.2-py3-none-any.whl (3.4 MB)
+Using cached ipydatawidgets-4.3.5-py2.py3-none-any.whl (271 kB)
+Using cached traittypes-0.2.3-py2.py3-none-any.whl (8.1 kB)
+Installing collected packages: mpmath, widgetsnbextension, traittypes, sympy, scipy, pyparsing, pillow, networkx, kiwisolver, jupyterlab_widgets, importlib-resources, h5py, fsspec, fonttools, filelock, drjit, cycler, contourpy, torch, mitsuba, matplotlib, ipywidgets, ipydatawidgets, pythreejs, sionna-rt, sionna
+
+Successfully installed contourpy-1.3.3 cycler-0.12.1 drjit-1.5.0 filelock-4.3.3 fonttools-4.69.1 fsspec-2026.9.0 h5py-3.16.0 importlib-resources-7.1.0 ipydatawidgets-4.3.5 ipywidgets-8.1.9 jupyterlab_widgets-3.0.17 kiwisolver-1.5.1 matplotlib-3.11.2 mitsuba-3.9.1 mpmath-1.3.0 networkx-3.6.1 pillow-13.0.0 pyparsing-3.3.3 pythreejs-2.4.2 scipy-1.16.3 sionna-2.0.1 sionna-rt-2.2.1 sympy-1.14.0 torch-2.14.1 traittypes-0.2.3 widgetsnbextension-4.0.16
+
+done
+#
+# To activate this environment, use
+#
+#     $ conda activate p09c
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+=== conda list === 
+numpy                            2.4.6            py311h65cb7f3_0       conda-forge
+sionna                           2.0.1            pypi_0                pypi
+sionna-rt                        2.2.1            pypi_0                pypi
+torch                            2.14.1           pypi_0                pypi
+=== SMOKE (khong KMP_DUPLICATE_LIB_OK) === 
+[NbConvertApp] Converting notebook P09_Autoencoder_Claude_(3).ipynb to notebook
+D:\miniconda\envs\p09c\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "D:\miniconda\envs\p09c\Scripts\jupyter-nbconvert-script.py", line 9, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\jupyter_core\application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "D:\miniconda\envs\p09c\Lib\site-packages\traitlets\config\application.py", line 1080, in launch_instance
+    app.start()
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\exporters\exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\exporters\exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\exporters\notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\exporters\exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\exporters\exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\preprocessors\base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\preprocessors\execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbconvert\preprocessors\execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "D:\miniconda\envs\p09c\Lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+# Ki\u1ec3m tra tr\u01b0\u1edbc khi ch\u1ea1y: 3 file P09 g\u1ed1c có \u0111\u1ee7 không? (thi\u1ebfu s\u1ebd làm h\u1ecfng m\u1ee5c 3 sau nhi\u1ec1u phút ch\u1ea1y)
+REQUIRED_P09 = ['awgn_autoencoder_weights_conventional_training',
+                'awgn_autoencoder_weights_rl_training',
+                'awgn_autoencoder_results']
+_missing = [f for f in REQUIRED_P09 if not (P09_DIR / f).exists()]
+if _missing:
+    raise FileNotFoundError(
+        f'Thi\u1ebfu file P09 g\u1ed1c trong {P09_DIR.resolve()}: {_missing}. '
+        'Chép chúng t\u1eeb th\u01b0 m\u1ee5c P09 g\u1ed1c vào cùng ch\u1ed7 v\u1edbi notebook, ho\u1eb7c \u0111\u1eb7t bi\u1ebfn môi tr\u01b0\u1eddng P09C_P09_DIR.')
+print('\u2713 \u0110\u1ee7 file P09 g\u1ed1c trong', P09_DIR.resolve())
+
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mFileNotFoundError[39m                         Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[6][39m[32m, line 7[39m
+[32m      3[39m                 [33m'awgn_autoencoder_weights_rl_training'[39m,
+[32m      4[39m                 'awgn_autoencoder_results']
+[32m      5[39m _missing = [f [38;5;28;01mfor[39;00m f [38;5;28;01min[39;00m REQUIRED_P09 [38;5;28;01mif[39;00m [38;5;28;01mnot[39;00m (P09_DIR / f).exists()]
+[32m      6[39m [38;5;28;01mif[39;00m _missing:
+[32m----> [39m[32m7[39m     raise FileNotFoundError(
+[32m      8[39m         [33mf'Thi\u1ebfu file P09 g\u1ed1c trong {P09_DIR.resolve()}: {_missing}. '[39m
+[32m      9[39m         'Chép chúng t\u1eeb th\u01b0 m\u1ee5c P09 g\u1ed1c vào cùng ch\u1ed7 v\u1edbi notebook, ho\u1eb7c \u0111\u1eb7t bi\u1ebfn môi tr\u01b0\u1eddng P09C_P09_DIR.')
+[32m     10[39m print([33m'\u2713 \u0110\u1ee7 file P09 g\u1ed1c trong'[39m, P09_DIR.resolve())
+
+[31mFileNotFoundError[39m: Thi\u1ebfu file P09 g\u1ed1c trong D:\test_run: ['awgn_autoencoder_weights_conventional_training', 'awgn_autoencoder_weights_rl_training', 'awgn_autoencoder_results']. Chép chúng t\u1eeb th\u01b0 m\u1ee5c P09 g\u1ed1c vào cùng ch\u1ed7 v\u1edbi notebook, ho\u1eb7c \u0111\u1eb7t bi\u1ebfn môi tr\u01b0\u1eddng P09C_P09_DIR.
+
+=== SMOKE lan 2 (khong KMP_DUPLICATE_LIB_OK) === 
+[NbConvertApp] Converting notebook P09_Autoencoder_Claude_(3).ipynb to notebook
+D:\miniconda\envs\p09c\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 1332002 bytes to smoke_run.ipynb
